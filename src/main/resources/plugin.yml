@@ -1,18 +1,21 @@
-name: AegisGuard
-main: net.aegisguard.AegisGuardPlugin
+name: Aegis
+main: net.aegis.AegisPlugin
 version: 1.0.0
 api-version: '1.20'
-author: AegisGuard
+author: Aegis
 description: Basic server-side protection for Spigot and Paper.
 commands:
-  aegisguard:
-    description: Manage AegisGuard
+  aegis:
+    description: Manage Aegis
     usage: /<command> [reload|status]
-    permission: aegisguard.admin
+    permission: aegis.admin
 permissions:
-  aegisguard.admin:
-    description: Allows managing AegisGuard
+  aegis.admin:
+    description: Allows managing Aegis
     default: op
-  aegisguard.bypass:
-    description: Allows bypassing AegisGuard checks
+  aegis.alerts:
+    description: Receives Aegis detection alerts
+    default: op
+  aegis.bypass:
+    description: Allows bypassing Aegis checks
     default: op

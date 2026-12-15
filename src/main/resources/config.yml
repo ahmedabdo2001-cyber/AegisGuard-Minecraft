@@ -11,3 +11,23 @@ illegal-items:
   enabled: true
   max-custom-name-length: 128
   max-lore-lines: 16
+
+detections:
+  speed:
+    enabled: true
+    blocks-per-second: 12.0
+    consecutive-samples: 4
+  flight:
+    enabled: true
+  reach:
+    enabled: true
+    max-distance: 5.0
+
+alerts:
+  cooldown-millis: 5000
+
+anti-bot:
+  enabled: true
+  window-seconds: 10
+  joins-threshold: 8
+  alert-cooldown-seconds: 30

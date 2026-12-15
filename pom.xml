@@ -4,10 +4,10 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>net.aegisguard</groupId>
-    <artifactId>AegisGuard</artifactId>
+    <groupId>net.aegis</groupId>
+    <artifactId>Aegis</artifactId>
     <version>1.0.0</version>
-    <name>AegisGuard</name>
+    <name>Aegis</name>
     <description>Basic server-side protection plugin for Spigot and Paper.</description>
 
     <properties>

@@ -28,11 +28,11 @@ jobs:
       - name: Upload plugin JAR
         uses: actions/upload-artifact@v4
         with:
-          name: AegisGuard-1.0.0
-          path: target/AegisGuard-1.0.0.jar
+          name: Aegis-1.0.0
+          path: target/Aegis-1.0.0.jar
 
       - name: Publish release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: target/AegisGuard-1.0.0.jar
+          files: target/Aegis-1.0.0.jar
