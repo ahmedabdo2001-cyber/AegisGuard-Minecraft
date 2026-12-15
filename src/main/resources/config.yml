@@ -1,0 +1,13 @@
+chat:
+  enabled: true
+  cooldown-millis: 700
+  max-duplicates: 3
+
+commands:
+  enabled: true
+  cooldown-millis: 500
+
+illegal-items:
+  enabled: true
+  max-custom-name-length: 128
+  max-lore-lines: 16
